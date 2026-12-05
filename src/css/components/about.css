@@ -1,0 +1,288 @@
+
+/* ========================================
+   ABOUT — BASE
+======================================== */
+
+.about {
+  width: 100%;
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.about__container {
+  width: min(100% - 3rem, var(--largura-conteudo));
+  margin: 0 auto;
+}
+
+.about__conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.about__etiqueta {
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.about__titulo {
+  max-width: 800px;
+  margin: 0;
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.about__descricao {
+  max-width: 720px;
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.about__textos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about__texto {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.8;
+}
+
+.about__destaques {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.about__destaque {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--cor-texto);
+  line-height: 1.5;
+}
+
+.about__destaque i {
+  color: var(--cor-destaque);
+  font-size: 1.2rem;
+}
+
+.about__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.8rem 1.5rem;
+  border: 1px solid var(--cor-primaria);
+  border-radius: var(--raio-total);
+  background: var(--cor-primaria);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background var(--transicao-padrao),
+    border-color var(--transicao-padrao),
+    transform var(--transicao-padrao);
+}
+
+.about__botao:hover {
+  transform: translateY(-3px);
+  border-color: var(--cor-destaque);
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+}
+
+/* ========================================
+   ABOUT — INSTITUCIONAL
+======================================== */
+
+.about--institucional .about__container {
+  max-width: 900px;
+}
+
+.about--institucional .about__conteudo {
+  align-items: center;
+  text-align: center;
+}
+
+.about--institucional .about__titulo,
+.about--institucional .about__descricao {
+  margin-inline: auto;
+}
+
+.about--institucional .about__textos {
+  text-align: left;
+}
+
+.about--institucional .about__destaques {
+  text-align: left;
+}
+
+/* ========================================
+   ABOUT — DIVIDIDA
+======================================== */
+
+.about--dividida .about__container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 4rem;
+}
+
+.about--dividida .about__imagem-wrapper {
+  overflow: hidden;
+  min-height: 420px;
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.about--dividida .about__imagem {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.about--dividida .about__conteudo {
+  justify-content: center;
+}
+
+/* ========================================
+   ABOUT — EDITORIAL
+======================================== */
+
+.about--editorial .about__container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.about__editorial-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 950px;
+}
+
+.about--editorial .about__titulo {
+  max-width: 950px;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  letter-spacing: -0.04em;
+}
+
+.about__editorial-body {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: start;
+  gap: 4rem;
+}
+
+.about--editorial .about__imagem-wrapper {
+  overflow: hidden;
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.about--editorial .about__imagem {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+.about__editorial-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about--editorial .about__descricao {
+  color: var(--cor-texto);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+.about a:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+  .about {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .about--dividida .about__container,
+  .about__editorial-body {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about--dividida .about__imagem-wrapper,
+  .about--dividida .about__imagem {
+    min-height: 300px;
+  }
+
+  .about__destaques {
+    grid-template-columns: 1fr;
+  }
+
+  .about--editorial .about__titulo {
+    font-size: clamp(2.5rem, 9vw, 4rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about__botao {
+    transition: none;
+  }
+
+  .about__botao:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   IDENTIFICAÇÃO DO LABORATÓRIO
+======================================== */
+
+.about-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.about-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

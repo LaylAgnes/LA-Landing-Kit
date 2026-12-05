@@ -1,0 +1,266 @@
+
+/* ========================================
+   FOOTER — BASE
+======================================== */
+
+.footer {
+  width: 100%;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+
+.footer__container {
+  width: min(100% - 3rem, var(--largura-conteudo));
+  margin: 0 auto;
+  padding: var(--espaco-lg) 0;
+}
+
+.footer__marca {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer__nome {
+  color: var(--cor-texto);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.footer__logo {
+  display: block;
+  width: auto;
+  max-width: 180px;
+  max-height: 65px;
+  object-fit: contain;
+}
+
+.footer__descricao {
+  max-width: 380px;
+  color: var(--cor-texto-suave);
+  line-height: 1.7;
+}
+
+.footer__conteudo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 2rem;
+}
+
+.footer__coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer__titulo {
+  color: var(--cor-texto);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.footer__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer__link {
+  color: var(--cor-texto-suave);
+  text-decoration: none;
+  transition: color var(--transicao-padrao);
+}
+
+.footer__link:hover {
+  color: var(--cor-destaque);
+}
+
+.footer__redes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer__rede {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-total);
+  color: var(--cor-texto);
+  text-decoration: none;
+  transition:
+    color var(--transicao-padrao),
+    background var(--transicao-padrao),
+    border-color var(--transicao-padrao);
+}
+
+.footer__rede:hover {
+  color: var(--cor-fundo);
+  background: var(--cor-destaque);
+  border-color: var(--cor-destaque);
+}
+
+.footer__rede i {
+  font-size: 1.1rem;
+}
+
+.footer__copyright,
+.footer__creditos {
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-pequeno);
+  text-align: center;
+}
+
+.footer__rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--cor-borda);
+}
+
+.footer__copyright,
+.footer__creditos {
+  margin: 0;
+}
+
+/* ========================================
+   FOOTER — SIMPLES
+======================================== */
+
+.footer--simples .footer__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer--simples .footer__descricao {
+  margin: 0;
+}
+
+/* ========================================
+   FOOTER — COMPLETO
+======================================== */
+
+.footer--completo .footer__container {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 2fr;
+  gap: 4rem;
+}
+
+.footer--completo .footer__redes {
+  grid-column: 1 / -1;
+  padding-top: 1rem;
+  border-top: 1px solid var(--cor-borda);
+}
+
+/* ========================================
+   FOOTER — PREMIUM
+======================================== */
+
+.footer--premium {
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(146, 117, 255, 0.16),
+      transparent 35%
+    ),
+    var(--cor-superficie);
+}
+
+.footer--premium .footer__container {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) 2fr;
+  gap: 5rem;
+  padding-top: var(--espaco-xl);
+  padding-bottom: var(--espaco-xl);
+}
+
+.footer--premium .footer__nome {
+  font-size: 2rem;
+}
+
+.footer--premium .footer__titulo {
+  color: var(--cor-destaque);
+}
+
+.footer--premium .footer__redes {
+  grid-column: 1 / -1;
+  padding-top: 2rem;
+  border-top: 1px solid var(--cor-borda);
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+.footer a:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+  .footer__container {
+    padding: var(--espaco-md) 0;
+  }
+
+  .footer--simples .footer__container,
+  .footer--completo .footer__container,
+  .footer--premium .footer__container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer--simples .footer__container {
+    align-items: flex-start;
+  }
+
+  .footer__conteudo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
+  }
+
+  .footer__rodape {
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .footer__conteudo {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   IDENTIFICAÇÃO DO LABORATÓRIO
+======================================== */
+
+.footer-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.footer-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

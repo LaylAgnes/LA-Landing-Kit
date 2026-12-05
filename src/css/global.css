@@ -1,0 +1,47 @@
+
+/* Configurações globais */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-principal);
+  font-size: var(--texto-normal);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+p {
+  color: var(--cor-texto-suave);
+}
+
+a {
+  transition: var(--transicao-padrao);
+}
+
+button {
+  cursor: pointer;
+}
+
+section {
+  position: relative;
+}
+
+.container {
+  max-width: var(--largura-conteudo);
+}

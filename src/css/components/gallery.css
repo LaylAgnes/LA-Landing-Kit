@@ -1,0 +1,252 @@
+
+/* ========================================
+   GALLERY — BASE
+======================================== */
+
+.gallery {
+  width: 100%;
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.gallery__container {
+  width: min(100% - 3rem, var(--largura-conteudo));
+  margin: 0 auto;
+}
+
+.gallery__cabecalho {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.gallery__etiqueta {
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.gallery__titulo-secao {
+  margin: 0;
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.gallery__descricao-secao {
+  max-width: 650px;
+  margin: 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.7;
+}
+
+.gallery__item {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  margin: 0;
+  border-radius: var(--raio-medio);
+  background: var(--cor-superficie);
+}
+
+.gallery__imagem {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery__item:hover .gallery__imagem {
+  transform: scale(1.04);
+}
+
+.gallery__legenda {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+  background: var(--cor-superficie-elevada);
+}
+
+.gallery__titulo {
+  color: var(--cor-texto);
+  font-size: 1rem;
+}
+
+.gallery__descricao {
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-pequeno);
+  line-height: 1.5;
+}
+
+/* ========================================
+   GALLERY — GRID
+======================================== */
+
+.gallery__grade--grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.gallery--grid .gallery__item {
+  aspect-ratio: 4 / 3;
+}
+
+/* ========================================
+   GALLERY — MASONRY
+======================================== */
+
+.gallery__grade--masonry {
+  columns: 3;
+  column-gap: 1.25rem;
+}
+
+.gallery--masonry .gallery__item {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 1.25rem;
+  break-inside: avoid;
+}
+
+.gallery--masonry .gallery__imagem {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+/* ========================================
+   GALLERY — DESTAQUE
+======================================== */
+
+.gallery__destaque {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 1.25rem;
+}
+
+.gallery__principal {
+  min-height: 500px;
+}
+
+.gallery__principal .gallery__item {
+  height: 100%;
+}
+
+.gallery__principal .gallery__imagem {
+  min-height: 500px;
+}
+
+.gallery__secundarias {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.gallery__secundarias .gallery__item {
+  min-height: 180px;
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+.gallery__item:focus-within {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+  .gallery__grade--grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery__grade--masonry {
+    columns: 2;
+  }
+
+  .gallery__destaque {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__principal,
+  .gallery__principal .gallery__imagem {
+    min-height: 400px;
+  }
+
+  .gallery__secundarias {
+    grid-template-rows: 220px 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .gallery__grade--grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__grade--masonry {
+    columns: 1;
+  }
+
+  .gallery__principal,
+  .gallery__principal .gallery__imagem {
+    min-height: 300px;
+  }
+
+  .gallery__secundarias {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 160px 160px;
+    gap: 0.75rem;
+  }
+
+  .gallery__grade--grid,
+  .gallery__grade--masonry {
+    gap: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery__imagem {
+    transition: none;
+  }
+
+  .gallery__item:hover .gallery__imagem {
+    transform: none;
+  }
+}
+
+/* ========================================
+   IDENTIFICAÇÃO DO LABORATÓRIO
+======================================== */
+
+.gallery-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.gallery-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

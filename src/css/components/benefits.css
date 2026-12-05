@@ -1,0 +1,230 @@
+
+/* ========================================
+   LA LANDING KIT — BENEFITS
+======================================== */
+
+.benefits {
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.benefits__container {
+  max-width: var(--largura-conteudo);
+}
+
+/* Cabeçalho */
+
+.benefits__header {
+  max-width: 700px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.benefits__subtitle {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.benefits__title {
+  margin-bottom: 1rem;
+  color: var(--cor-texto);
+  font-size: var(--titulo-medio);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.benefits__description {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-grande);
+  line-height: 1.7;
+}
+
+/* Grade */
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* Itens */
+
+.benefits__item {
+  min-width: 0;
+}
+
+.benefits__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 1.5rem;
+  border-radius: var(--raio-medio);
+  background: rgba(146, 117, 255, 0.12);
+  color: var(--cor-destaque);
+  font-size: 1.5rem;
+}
+
+.benefits__item-title {
+  margin-bottom: 0.75rem;
+  color: var(--cor-texto);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.benefits__item-description {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.7;
+}
+
+/* Variação: Cards */
+
+.benefits--cards .benefits__item {
+  padding: 2rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+  transition:
+    transform var(--transicao-padrao),
+    border-color var(--transicao-padrao),
+    background var(--transicao-padrao);
+}
+
+.benefits--cards .benefits__item:hover {
+  transform: translateY(-6px);
+  border-color: var(--cor-primaria);
+  background: var(--cor-superficie-elevada);
+}
+
+/* Variação: Lista */
+
+.benefits--lista .benefits__grid {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.benefits--lista .benefits__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.benefits--lista .benefits__icon {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.benefits--lista .benefits__item-content {
+  flex: 1;
+}
+
+/* Variação: Destaque */
+
+.benefits--destaque .benefits__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.benefits--destaque .benefits__item {
+  position: relative;
+  padding: 2rem;
+  overflow: hidden;
+  border-left: 3px solid var(--cor-primaria);
+  border-radius: 0 var(--raio-medio) var(--raio-medio) 0;
+  background: var(--cor-superficie);
+}
+
+.benefits__detail {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+}
+
+/* Responsividade */
+
+@media (max-width: 991px) {
+  .benefits__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefits__title {
+    font-size: var(--titulo-pequeno);
+  }
+}
+
+@media (max-width: 767px) {
+  .benefits {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .benefits__header {
+    margin-bottom: 2.5rem;
+    text-align: left;
+  }
+
+  .benefits__title {
+    font-size: 2rem;
+  }
+
+  .benefits__description {
+    font-size: var(--texto-normal);
+  }
+
+  .benefits__grid,
+  .benefits--destaque .benefits__grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .benefits--cards .benefits__item,
+  .benefits--destaque .benefits__item {
+    padding: 1.5rem;
+  }
+
+  .benefits--lista .benefits__item {
+    gap: 1rem;
+  }
+}
+
+/* Acessibilidade: movimento reduzido */
+
+@media (prefers-reduced-motion: reduce) {
+  .benefits--cards .benefits__item {
+    transition: none;
+  }
+
+  .benefits--cards .benefits__item:hover {
+    transform: none;
+  }
+}
+
+/* Identificação dos exemplos no laboratório */
+
+.benefits-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.benefits-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

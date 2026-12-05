@@ -1,0 +1,54 @@
+
+:root {
+  /* Identidade visual */
+  --cor-primaria: #9275ff;
+  --cor-secundaria: #0c0c0f;
+  --cor-destaque: #c3adff;
+
+  /* Superfícies */
+  --cor-fundo: #0c0c0f;
+  --cor-superficie: #15151b;
+  --cor-superficie-elevada: #1c1c24;
+
+  /* Textos */
+  --cor-texto: #f4f2fa;
+  --cor-texto-suave: #a09dab;
+  --cor-borda: rgba(255, 255, 255, 0.09);
+
+  /* Tipografia */
+  --fonte-principal: Arial, sans-serif;
+  --fonte-titulos: Arial, sans-serif;
+
+  /* Tamanhos */
+  --texto-pequeno: 0.875rem;
+  --texto-normal: 1rem;
+  --texto-grande: 1.25rem;
+
+  --titulo-pequeno: 2rem;
+  --titulo-medio: 3rem;
+  --titulo-grande: clamp(3rem, 6vw, 5.5rem);
+
+  /* Espaçamentos */
+  --espaco-xs: 0.5rem;
+  --espaco-sm: 1rem;
+  --espaco-md: 2rem;
+  --espaco-lg: 4rem;
+  --espaco-xl: 6rem;
+
+  /* Bordas */
+  --raio-pequeno: 6px;
+  --raio-medio: 12px;
+  --raio-grande: 24px;
+  --raio-total: 999px;
+
+  /* Sombras */
+  --sombra-suave: 0 4px 20px rgba(0, 0, 0, 0.2);
+  --sombra-media: 0 12px 40px rgba(0, 0, 0, 0.3);
+
+  /* Layout */
+  --largura-conteudo: 1200px;
+  --altura-header: 80px;
+
+  /* Transições */
+  --transicao-padrao: 0.3s ease;
+}

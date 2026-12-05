@@ -1,0 +1,400 @@
+
+/* ========================================
+   CONTACT — BASE
+======================================== */
+
+.contact {
+  position: relative;
+  width: 100%;
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.contact__container {
+  max-width: var(--largura-conteudo);
+}
+
+/* Cabeçalho */
+
+.contact__cabecalho {
+  max-width: 720px;
+  margin: 0 auto var(--espaco-lg);
+  text-align: center;
+}
+
+.contact__etiqueta {
+  display: inline-block;
+  margin-bottom: var(--espaco-sm);
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact__titulo {
+  margin-bottom: var(--espaco-sm);
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: var(--titulo-medio);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.contact__descricao {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-grande);
+  line-height: 1.7;
+}
+
+/* ========================================
+   INFORMAÇÕES DE CONTATO
+======================================== */
+
+.contact__informacoes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+}
+
+.contact__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espaco-sm);
+}
+
+.contact__item > .bi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--raio-medio);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 1.3rem;
+}
+
+.contact__item-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.2rem;
+}
+
+.contact__item-titulo {
+  margin: 0;
+  color: var(--cor-texto);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.contact__item-valor {
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-normal);
+  line-height: 1.6;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.contact__item-valor:hover {
+  color: var(--cor-destaque);
+}
+
+/* Redes sociais */
+
+.contact__redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: var(--espaco-md);
+}
+
+.contact__rede {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-texto);
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition:
+    background var(--transicao-padrao),
+    color var(--transicao-padrao),
+    border-color var(--transicao-padrao);
+}
+
+.contact__rede:hover {
+  border-color: var(--cor-primaria);
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.contact__rede:focus-visible,
+.contact__botao:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   FORMULÁRIO
+======================================== */
+
+.contact__formulario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+  padding: var(--espaco-md);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.contact__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact__label {
+  color: var(--cor-texto);
+  font-size: var(--texto-pequeno);
+  font-weight: 600;
+}
+
+.contact__input,
+.contact__textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-medio);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-principal);
+  font-size: var(--texto-normal);
+  transition: border-color var(--transicao-padrao);
+}
+
+.contact__input::placeholder,
+.contact__textarea::placeholder {
+  color: var(--cor-texto-suave);
+  opacity: 0.7;
+}
+
+.contact__input:focus,
+.contact__textarea:focus {
+  border-color: var(--cor-primaria);
+  outline: 2px solid rgba(146, 117, 255, 0.15);
+}
+
+.contact__textarea {
+  min-height: 130px;
+  resize: none;
+}
+
+.contact__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  width: fit-content;
+  min-height: 48px;
+  padding: 0.85rem 1.5rem;
+  border: none;
+  border-radius: var(--raio-total);
+  background: var(--cor-primaria);
+  color: #fff;
+  font-family: var(--fonte-principal);
+  font-size: var(--texto-normal);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform var(--transicao-padrao),
+    background var(--transicao-padrao);
+}
+
+.contact__botao:hover {
+  transform: translateY(-2px);
+  background: var(--cor-destaque);
+  color: var(--cor-secundaria);
+}
+
+/* ========================================
+   VARIAÇÃO 1 — DIVIDIDO
+======================================== */
+
+.contact--dividido .contact__dividido {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: var(--espaco-lg);
+}
+
+.contact--dividido .contact__direto {
+  padding-top: var(--espaco-sm);
+}
+
+/* ========================================
+   VARIAÇÃO 2 — DIRETO
+======================================== */
+
+.contact--direto .contact__direto {
+  display: flex;
+  flex-direction: column;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: var(--espaco-lg);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.contact--direto .contact__item {
+  padding-bottom: var(--espaco-sm);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.contact--direto .contact__item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* ========================================
+   VARIAÇÃO 3 — IMERSIVO
+======================================== */
+
+.contact--imersivo .contact__imersivo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  padding: var(--espaco-xl) var(--espaco-md);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-superficie);
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+}
+
+.contact__imersivo-titulo {
+  max-width: 750px;
+  margin-bottom: var(--espaco-sm);
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: var(--titulo-grande);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.contact__imersivo-descricao {
+  max-width: 600px;
+  margin-bottom: var(--espaco-md);
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-grande);
+  line-height: 1.7;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 991px) {
+  .contact--dividido .contact__dividido {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-md);
+  }
+}
+
+@media (max-width: 767px) {
+  .contact {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .contact__cabecalho {
+    margin-bottom: var(--espaco-md);
+    text-align: left;
+  }
+
+  .contact__titulo {
+    font-size: var(--titulo-pequeno);
+  }
+
+  .contact__descricao {
+    font-size: var(--texto-normal);
+  }
+
+  .contact--dividido .contact__dividido {
+    grid-template-columns: 1fr;
+  }
+
+  .contact--direto .contact__direto {
+    padding: var(--espaco-md);
+  }
+
+  .contact--imersivo .contact__imersivo {
+    min-height: 350px;
+    padding: var(--espaco-lg) var(--espaco-md);
+  }
+
+  .contact__imersivo-titulo {
+    font-size: var(--titulo-medio);
+  }
+}
+
+@media (max-width: 575px) {
+  .contact__formulario {
+    padding: var(--espaco-sm);
+  }
+
+  .contact__botao {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .contact__rede,
+  .contact__botao,
+  .contact__input,
+  .contact__textarea {
+    transition: none;
+  }
+
+  .contact__botao:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   IDENTIFICAÇÃO DO LABORATÓRIO
+======================================== */
+
+.contact-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.contact-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

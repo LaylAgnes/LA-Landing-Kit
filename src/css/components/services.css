@@ -1,0 +1,339 @@
+
+/* ========================================
+   LA LANDING KIT
+   SISTEMA DE SERVIÇOS
+======================================== */
+
+/* ESTRUTURA BASE */
+
+.services {
+  width: 100%;
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.services__container {
+  width: min(100% - 48px, var(--largura-conteudo));
+  margin-inline: auto;
+}
+
+/* CABEÇALHO */
+
+.services__header {
+  max-width: 680px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.services__subtitle {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--cor-primaria);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.services__title {
+  margin: 0 0 18px;
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: var(--titulo-medio);
+  line-height: 1.1;
+}
+
+.services__description {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-normal);
+  line-height: 1.7;
+}
+
+/* CONTEÚDO DOS SERVIÇOS */
+
+.services__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.services__item-title {
+  margin: 0;
+  color: var(--cor-texto);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.services__item-description {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.7;
+}
+
+.services__price {
+  color: var(--cor-destaque);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.services__content > .bi {
+  color: var(--cor-primaria);
+  font-size: 2rem;
+}
+
+.services__image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* BOTÕES */
+
+.services__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 22px;
+  border: 1px solid var(--cor-primaria);
+  border-radius: var(--raio-medio);
+  background: var(--cor-primaria);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transicao-padrao);
+}
+
+.services__botao:hover {
+  background: var(--cor-destaque);
+  border-color: var(--cor-destaque);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* 1. LAYOUT EM CARDS */
+
+.services--cards .services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.services__card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.services__card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cor-primaria);
+}
+
+.services__card .services__content {
+  flex: 1;
+  padding: 28px;
+}
+
+.services__card .services__image {
+  height: 220px;
+}
+
+/* 2. LAYOUT EM LISTA */
+
+.services--lista .services__grid {
+  display: flex;
+  flex-direction: column;
+  max-width: 850px;
+  margin-inline: auto;
+}
+
+.services__list-item {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.services__list-item:first-child {
+  border-top: 1px solid var(--cor-borda);
+}
+
+.services__list-item .services__content {
+  display: grid;
+  grid-template-columns: 50px 1fr auto;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.services__list-item .services__content > .bi {
+  grid-row: span 3;
+}
+
+.services__list-item .services__item-title {
+  grid-column: 2;
+}
+
+.services__list-item .services__item-description {
+  grid-column: 2;
+}
+
+.services__list-item .services__price {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.services__list-item .services__botao {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+}
+
+/* 3. SERVIÇO EM DESTAQUE */
+
+.services--destaque .services__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.services__featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  padding: 32px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+}
+
+.services__featured:nth-child(even) {
+  direction: rtl;
+}
+
+.services__featured:nth-child(even) > * {
+  direction: ltr;
+}
+
+.services__featured .services__image {
+  height: 360px;
+  border-radius: var(--raio-medio);
+}
+
+.services__featured .services__content {
+  padding: 20px;
+}
+
+.services__featured .services__item-title {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* BOTÃO GERAL */
+
+.services__footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 991px) {
+  .services--cards .services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services__featured {
+    gap: 25px;
+    padding: 22px;
+  }
+
+  .services__featured .services__image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .services__container {
+    width: min(100% - 36px, var(--largura-conteudo));
+  }
+
+  .services__header {
+    margin-bottom: 38px;
+  }
+
+  .services__title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .services--cards .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services__featured {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .services__featured:nth-child(even) {
+    direction: ltr;
+  }
+
+  .services__featured .services__image {
+    height: 260px;
+  }
+
+  .services__featured .services__content {
+    padding: 8px;
+  }
+
+  .services__list-item .services__content {
+    grid-template-columns: 40px 1fr;
+    gap: 12px 16px;
+  }
+
+  .services__list-item .services__content > .bi {
+    grid-row: 1 / span 2;
+  }
+
+  .services__list-item .services__item-title,
+  .services__list-item .services__item-description,
+  .services__list-item .services__price,
+  .services__list-item .services__botao {
+    grid-column: 2;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .services__card .services__content {
+    padding: 22px;
+  }
+
+  .services__featured {
+    padding: 16px;
+  }
+
+  .services__footer .services__botao {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services__card,
+  .services__botao {
+    transition: none;
+  }
+}

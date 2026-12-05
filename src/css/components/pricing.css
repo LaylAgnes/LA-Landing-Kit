@@ -1,0 +1,369 @@
+
+/* ========================================
+   PRICING — BASE
+======================================== */
+
+.pricing {
+  width: 100%;
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.pricing__container {
+  width: min(100% - 3rem, var(--largura-conteudo));
+  margin: 0 auto;
+}
+
+.pricing__cabecalho {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 3.5rem;
+  text-align: center;
+}
+
+.pricing__etiqueta {
+  color: var(--cor-destaque);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pricing__titulo-secao {
+  max-width: 800px;
+  margin: 0;
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.pricing__descricao-secao {
+  max-width: 650px;
+  margin: 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.7;
+}
+
+/* ========================================
+   PRICING — CARDS
+======================================== */
+
+.pricing__grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.pricing__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.pricing__card--destaque {
+  border-color: var(--cor-primaria);
+  background: var(--cor-superficie-elevada);
+  box-shadow: var(--sombra-media);
+}
+
+.pricing__selo {
+  align-self: flex-start;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--raio-total);
+  background: var(--cor-primaria);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.pricing__nome {
+  margin: 0;
+  color: var(--cor-texto);
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.pricing__descricao {
+  margin: -0.75rem 0 0;
+  color: var(--cor-texto-suave);
+  line-height: 1.6;
+}
+
+.pricing__preco {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.pricing__valor {
+  color: var(--cor-texto);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.pricing__periodo {
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-pequeno);
+}
+
+.pricing__preco-anterior {
+  width: 100%;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-pequeno);
+}
+
+.pricing__recursos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  margin: 0;
+  border-top: 1px solid var(--cor-borda);
+  list-style: none;
+}
+
+.pricing__recurso {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: var(--cor-texto-suave);
+  line-height: 1.5;
+}
+
+.pricing__recurso i {
+  flex-shrink: 0;
+  color: var(--cor-destaque);
+  font-size: 1.1rem;
+}
+
+.pricing__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin-top: auto;
+  padding: 0.8rem 1.25rem;
+  border: 1px solid var(--cor-primaria);
+  border-radius: var(--raio-total);
+  background: var(--cor-primaria);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background var(--transicao-padrao),
+    border-color var(--transicao-padrao),
+    transform var(--transicao-padrao);
+}
+
+.pricing__botao:hover {
+  transform: translateY(-2px);
+  border-color: var(--cor-destaque);
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+}
+
+/* ========================================
+   PRICING — TABELA
+======================================== */
+
+.pricing__tabela-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-medio);
+}
+
+.pricing__tabela {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  background: var(--cor-superficie);
+  text-align: center;
+}
+
+.pricing__tabela th,
+.pricing__tabela td {
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.pricing__tabela thead th {
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-texto);
+  font-size: 1rem;
+}
+
+.pricing__tabela tbody th {
+  color: var(--cor-texto);
+  font-weight: 600;
+  text-align: left;
+}
+
+.pricing__tabela td {
+  color: var(--cor-texto-suave);
+}
+
+.pricing__tabela tr:last-child th,
+.pricing__tabela tr:last-child td {
+  border-bottom: 0;
+}
+
+.pricing__tabela .pricing__preco {
+  justify-content: center;
+}
+
+.pricing__tabela .pricing__valor {
+  font-size: 1.4rem;
+}
+
+.pricing__tabela .pricing__botao {
+  min-width: 130px;
+}
+
+.pricing__coluna-destaque {
+  color: var(--cor-destaque) !important;
+}
+
+.pricing__disponivel {
+  color: var(--cor-destaque);
+  font-weight: 700;
+}
+
+.pricing__indisponivel {
+  color: var(--cor-texto-suave);
+  opacity: 0.65;
+}
+
+/* ========================================
+   PRICING — DESTAQUE
+======================================== */
+
+.pricing__destaque {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 1.5fr;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.pricing__card--principal {
+  justify-content: center;
+  padding: 2.5rem;
+  border-color: var(--cor-primaria);
+  background:
+    radial-gradient(
+      circle at 80% 10%,
+      rgba(146, 117, 255, 0.2),
+      transparent 45%
+    ),
+    var(--cor-superficie-elevada);
+}
+
+.pricing__alternativas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+/* ========================================
+   OBSERVAÇÕES
+======================================== */
+
+.pricing__observacao {
+  margin: 2rem 0 0;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-pequeno);
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+.pricing a:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 900px) {
+  .pricing__grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pricing__destaque {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing__alternativas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing {
+    padding: var(--espaco-lg) 0;
+  }
+
+  .pricing__grade,
+  .pricing__alternativas {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing__card {
+    padding: 1.5rem;
+  }
+
+  .pricing__cabecalho {
+    margin-bottom: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing__botao {
+    transition: none;
+  }
+
+  .pricing__botao:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   IDENTIFICAÇÃO DO LABORATÓRIO
+======================================== */
+
+.pricing-demo-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.pricing-demo-label {
+  display: inline-block;
+  margin: 0 24px 24px;
+  padding: 8px 14px;
+  border-radius: var(--raio-total);
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-destaque);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

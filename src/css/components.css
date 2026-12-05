@@ -1,0 +1,232 @@
+
+/* =====================================
+   BOTÕES REUTILIZÁVEIS
+===================================== */
+
+.btn-custom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid transparent;
+  border-radius: var(--raio-total);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transicao-padrao);
+}
+
+.btn-custom:hover {
+  transform: translateY(-3px);
+}
+
+.btn-custom--primary {
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.btn-custom--primary:hover {
+  background: #a38bff;
+  color: #fff;
+}
+
+.btn-custom--secondary {
+  background: transparent;
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.btn-custom--secondary:hover {
+  border-color: var(--cor-primaria);
+  color: var(--cor-destaque);
+}
+
+/* =====================================
+   BOTÃO WHATSAPP
+===================================== */
+
+.btn-whatsapp {
+  background: #20b858;
+  color: #fff;
+}
+
+.btn-whatsapp:hover {
+  background: #179c49;
+  color: #fff;
+}
+
+/* ========================================
+   BOTÃO FLUTUANTE DO WHATSAPP
+======================================== */
+
+.whatsapp-flutuante {
+  position: fixed;
+  bottom: 24px;
+  z-index: 1050;
+
+  display: grid;
+  place-items: center;
+
+  width: 60px;
+  height: 60px;
+
+  color: #ffffff;
+  background-color: #20b858;
+
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+  font-size: 1.8rem;
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.whatsapp-flutuante--direita {
+  right: 24px;
+}
+
+.whatsapp-flutuante--esquerda {
+  left: 24px;
+}
+
+.whatsapp-flutuante:hover {
+  color: #ffffff;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.whatsapp-flutuante:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+@media (max-width: 576px) {
+  .whatsapp-flutuante {
+    width: 54px;
+    height: 54px;
+
+    bottom: 18px;
+    font-size: 1.6rem;
+  }
+
+  .whatsapp-flutuante--direita {
+    right: 18px;
+  }
+
+  .whatsapp-flutuante--esquerda {
+    left: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-flutuante {
+    transition: none;
+  }
+}
+
+/* =====================================
+   CARDS REUTILIZÁVEIS
+===================================== */
+
+.card-custom {
+  height: 100%;
+  padding: 32px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+  transition: var(--transicao-padrao);
+}
+
+.card-custom:hover {
+  transform: translateY(-6px);
+  border-color: var(--cor-primaria);
+}
+
+.card-custom > i {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--cor-primaria);
+  font-size: 2rem;
+}
+
+.card-custom h3 {
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+}
+
+.card-custom p {
+  margin-bottom: 0;
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+
+/* =====================================
+   CABEÇALHO REUTILIZÁVEL
+===================================== */
+
+.site-header-custom {
+  width: 100%;
+}
+
+.site-header-custom .brand-logo {
+  display: block;
+  width: auto;
+  max-width: 160px;
+  max-height: 45px;
+  object-fit: contain;
+}
+
+.site-header-custom .navbar-toggler {
+  padding: 8px 12px;
+  border-radius: var(--raio-pequeno);
+}
+
+.site-header-custom .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(146, 117, 255, 0.25);
+}
+
+.site-header-custom .navbar-collapse {
+  transition: var(--transicao-padrao);
+}
+
+@media (max-width: 991.98px) {
+  .site-header-custom .navbar-collapse {
+    padding: 20px 0;
+  }
+
+  .site-header-custom .nav-link {
+    padding: 12px 0;
+  }
+}
+
+
+/* =====================================
+   LABORATÓRIO DE COMPONENTES
+===================================== */
+
+.component-demo {
+  margin-top: 45px;
+  padding: 30px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background: var(--cor-superficie);
+}
+
+.component-demo h3 {
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+}
+
+.demo-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
