@@ -69,7 +69,7 @@ export function iniciarLaboratorioContact() {
     {
       variacao: 'imersivo',
       titulo: 'Contact Imersivo',
-      imagem: '/images/contact-background.jpg',
+      imagem: '/images/about-equipe.jpg',
       tituloImersivo: 'Vamos tirar seu projeto do papel?',
       descricaoImersiva: 'Entre em contato e descubra como podemos ajudar.'
     }

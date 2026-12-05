@@ -56,7 +56,7 @@ const exemplos = [
         }
       ],
       tituloVideo: 'Vídeo institucional de demonstração',
-      imagemFundo: '/images/video-background.jpg',
+      imagemFundo: '/images/hero-cinematografica.png',
       etiqueta: 'Uma nova perspectiva',
       titulo: 'Transformando ideias em experiências',
       descricao: 'Conteúdo visual para apresentar sua marca de maneira envolvente.'

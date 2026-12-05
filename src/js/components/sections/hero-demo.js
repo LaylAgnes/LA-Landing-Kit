@@ -29,7 +29,7 @@ export function iniciarLaboratorioHero() {
       subtitulo: 'Soluções profissionais',
       titulo: 'Transformamos ideias em resultados.',
       descricao: 'Apresente seus serviços com clareza e personalidade.',
-      imagem: '/public/images/hero-dividida.png',
+      imagem: '/images/hero-dividida.png',
       textoAlternativo: 'Ambiente profissional moderno',
       botoes: [
         {
@@ -44,7 +44,7 @@ export function iniciarLaboratorioHero() {
       subtitulo: 'Uma experiência diferente',
       titulo: 'Conecte-se com o extraordinário.',
       descricao: 'Uma imagem de fundo pode transformar a primeira impressão.',
-      imagem: '/public/images/hero-imersiva.png',
+      imagem: '/images/hero-imersiva.png',
       botoes: [
         {
           texto: 'Explorar',
@@ -57,7 +57,7 @@ export function iniciarLaboratorioHero() {
       subtitulo: 'Design com personalidade',
       titulo: 'Sua história merece ser contada.',
       descricao: 'Composição assimétrica e tipografia marcante.',
-      imagem: '/public/images/hero-editorial.png',
+      imagem: '/images/hero-editorial.png',
       textoAlternativo: 'Fotografia editorial de ambiente',
       botoes: [
         {
@@ -72,8 +72,8 @@ export function iniciarLaboratorioHero() {
       subtitulo: 'Uma experiência cinematográfica',
       titulo: 'Entre em um novo universo.',
       descricao: 'Movimento, atmosfera e identidade visual.',
-      video: '/public/videos/hero.mp4',
-      poster: '/public/images/hero-cinematografica.png',
+      video: '/videos/hero.mp4',
+      poster: '/images/hero-cinematografica.png',
       botoes: [
         {
           texto: 'Começar agora',
